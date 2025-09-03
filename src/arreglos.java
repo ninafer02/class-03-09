@@ -1,0 +1,5 @@
+public class arreglos {
+    public static void main(String[] args){
+
+    }
+}
